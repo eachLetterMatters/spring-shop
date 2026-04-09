@@ -1,5 +1,6 @@
 package com.example.spring_shop.service.product;
 
+import com.example.spring_shop.dto.ProductDto;
 import com.example.spring_shop.model.Product;
 import com.example.spring_shop.request.AddProductRequest;
 import com.example.spring_shop.request.ProductUpdateRequest;
@@ -19,4 +20,7 @@ public interface IProductService {
     List<Product> getProductsByBrandAndName(String brand, String name);
     Long countProductsByBrandAndName(String brand, String name);
 
+    List<ProductDto> getConvertedProducts(List<Product> products);
+
+    ProductDto convertToDto(Product product);
 }
